@@ -48,7 +48,7 @@ It is plain and, moreover, one of the simplest charge models. You get as much as
 Time & Material takes the advantage of a casual ticket system where progress and time are clear.
 
 ### Fixed monthly fee 
-It can be viewed as a variation of Time & Material, but with a fixed budget for each month. So we dedicate the fixed amount of time, and what failed to fit within the period is left for the next. 
+It can be viewed as a variation of Time & Material, but with a fixed budget for each month. So we dedicate some fixed amount of time, and what failed to fit within a period is left for the next. 
 
 This looks perfect for project maintenance, but in rare cases can be applied to software development, if a client has limited monthly budget and for some reason appreciates the product to be delivered in equable batches.
 

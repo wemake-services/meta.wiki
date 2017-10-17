@@ -1,5 +1,5 @@
 ## Developers
-- Our internal process principles are: 
+Our internal process principles are: 
 - We pay per task (please read below).
 - The task rate is not a subject of argument in situ.
 - We work remotely.
@@ -21,7 +21,7 @@ So, e.g., we do not care of where are you based or where are you from, but we ce
 ### How can my hourly rate be changed
 It is perfectly possible, and you are very welcome to increase your hourly rate. 
 
-The most important thing that helps us to estimate things like that is, basically, how much of our seniors' time you save. By being capable to close complicated tickets on your own, without requesting help of others, you decrease our expenses and we can pay you more.
+The most important thing that helps us to estimate things like that is, basically, how much of superiors' time you save. By being capable to close complicated tickets on your own, without requesting help of others, you decrease our expenses and we can pay you more.
 
 We also sort tasks into senior and middle ones. If you successfully tackle senior-level tasks without help of higher level developers, after some number of payment rounds (for most of the projects the payment round lasts three days) you get promoted.
 

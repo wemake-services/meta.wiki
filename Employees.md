@@ -28,6 +28,9 @@ We also sort tasks into senior and middle ones. If you successfully tackle senio
 Each time you get promoted, the absolute value of promotion also grows.
 
 ### What does the process look like?
+
+![work_process.png](https://github.com/wemake-services/meta/blob/master/assets/work_process.png)
+
 Summing up the whole thing. First, we agree on your rate. You then receive one task at a time, and get the next once you have finished. If you find essentials gaps in the problem description, you update the status to 'Request more data', and you get assigned to another task. 
 
 You are welcome to leave clear to-do's for yourself and the one who will provide the missing pieces to let you deliver on that task later.

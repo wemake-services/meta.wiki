@@ -54,13 +54,4 @@ This looks perfect for project maintenance, but in rare cases can be applied to 
 
 
 ### Let's go straight to the thing
-If you want us to estimate a project of yours, please answer the questions below. 
-1. What kind of services would you need: dropdown
-2. Please feel free to add any details: textfield 
-3. Budget (approx.): 
-4. When would you want us to get it started: 
-	1. I need it yesterday, please
-	2. one or two weeks
-	3. within a month 
-	4. don't know yet 
-5. How would like us to contact you, and your name: textfield
+Just call us at +7 (985) 390-29-00, or fill out the form and we will reach out: https://goo.gl/forms/fddh13DYaiEWfAVy1

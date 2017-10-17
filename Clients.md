@@ -1,5 +1,3 @@
-# Clients
-
 ## What can we do for you
 - Fancy backend. 
 - Full-stack projects.

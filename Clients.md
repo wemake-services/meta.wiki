@@ -8,7 +8,7 @@
 
 ## How do we work
 ### We love good code
-High code quality is something we've made our mission and speciality of.  We do not tolerate letting things slide their way. It might seem considerably expensive, but you get a  product that people enjoy and that is easy to maintain through time. No one can guarantee that there will be no unforeseen issues, but we believe the meticulous handling based on the best industry practices results in much less of that and you pay less in the long run.
+High code quality is something we've made our mission and speciality of. We do not tolerate letting things slide their way. It might seem relatively expensive, but you get a product that people enjoy and that is easy to maintain through time. No one can guarantee that there will be no unforeseen issues, but we believe the meticulous handling based on the best industry practices results in much less of that and you pay less in the long run.
 
 ### We are business-oriented
 We do not work on made-up issues or things we just find convenient to work with against your real needs and interest. We develop what helps you move towards your particular business goals. 

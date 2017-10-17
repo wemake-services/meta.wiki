@@ -1,5 +1,3 @@
-# Apply for a job
-
 ## Who we are looking for
 1. You love Python and/or javascript.
 2. You have some open-source contribution we can take a look at.

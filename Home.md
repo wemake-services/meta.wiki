@@ -4,6 +4,6 @@
 
 Our core technologies include, but are not limited to Python, Elixir & JavaScript.
 
-We are generally fond of Flex Time and Budget, Flex Scope approach which, we believe, allows to achieve the best results when there is an indisputable deadline. We'd love to show that to you.
+We are generally fond of [Flex Time and Budget, Flex Scope](https://gettingreal.37signals.com/ch02_Fix_Time_and_Budget_Flex_Scope.php) approach which, we believe, allows to achieve the best results when there is an indisputable deadline. We'd love to show that to you.
 
 We also work with fixed scope and budget and flex time, time & material, and even with standard project management triangle. We choose the approach that suits your goals best.

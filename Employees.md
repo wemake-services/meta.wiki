@@ -31,7 +31,6 @@ Each time you get promoted, the absolute value of promotion also grows.
 Summing up the whole thing. First, we agree on your rate. You then receive one task at a time, and get the next once you have finished. If you find essentials gaps in the problem description, you update the status to 'Request more data', and you get assigned to another task. 
 
 You are welcome to leave clear to-do's for yourself and the one who will provide the missing pieces to let you deliver on that task later.
-Each task assigned to you must be closed within 3 days unless otherwise is clearly stated.
 
 ### If you got stuck
 If you find yourself stuck while delivering the task, but you are dedicated to deliver by yourself, you might first want to try to find the answer by following the XY problem pattern or check if your embarrassment is caused by the fact that task or project environment, such as documentation provided, does not contain some information that is essential for this particular problem, and simply turn the ticket back to us with a request of such information.

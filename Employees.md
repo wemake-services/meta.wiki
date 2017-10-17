@@ -52,4 +52,4 @@ If you were able to successfully tackle your problem, please fix the correspondi
 1. Deactivate the Google Suite account.
 2. Close the agreement.
 3. Deactivate Atlassian account.
-4. Get the PyCharm/Todoist licenses back, if any. 
+4. Revoke the PyCharm/Todoist licenses, if any. 

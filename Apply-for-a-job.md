@@ -8,4 +8,4 @@ We are continuously open to hiring new software developers with expertise within
 Please note that if you seek the position in order to master your proficiency, this might probably be not the best opportunity for both of us as we don't tend to devote mush time to educate junior developers up to their good competence. 
 
 ## How to apply
-Please fill in the form: https://goo.gl/forms/IlunwspnmzfYm8be2 
+Please fill out the form: https://goo.gl/forms/IlunwspnmzfYm8be2 

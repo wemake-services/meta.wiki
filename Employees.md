@@ -1,10 +1,12 @@
 ## Developers
 Our internal process principles are: 
-- We pay per task (please read below).
+**- We pay per task (please read below).**
 - The task rate is not a subject of argument in situ.
-- We work remotely.
+**- We work only remotely.**
+- You are welcome to combine a full-time job with working on us.
 - We exercise sound judgement, so you are welcome to introduce it whenever you feel it needs to be introduced.  
 - All that is interesting about the project, or might be used more then one time, must be fixed in documentation.
+- We do not spend out clients' money on educating our developers.
 
 ### Task-based payment approach
 We have adopted a not very common but still effective in its way compensation practice based on tasks closed by a person. When hiring, we agree on your hourly rate, and, when assigning a task to you, we set a price for it basing on delivery time estimation and your fixed rate.
@@ -18,6 +20,17 @@ The first and most important thing we actually look at while calculating your ra
 
 So, e.g., we do not care of where are you based or where are you from, but we certainly will be concerned if you have an empty GitHub profile with no contribution. We are all great fans of open source projects, and we presume that people we'd love to work with are kind of the same. Basically,  the point is—if you love to code, you must have contributed somewhere—and if you don't, we would not like to add more pain to your life.
 
+So, please note we do not care of:
+- How much you were paid on your last job;
+- What is an average compensation level for a developer in the region where you are based;
+- Where you are based;
+- Age, gender, or nationality.
+
+But we do care of:
+- your open source contribution; 
+- your presence and activity on StackOverflow;
+- your competency, and qualification.
+
 ### How can my hourly rate be changed
 It is perfectly possible, and you are very welcome to increase your hourly rate. 
 
@@ -29,7 +42,7 @@ Each time you get promoted, the absolute value of promotion also grows.
 
 ### What does the process look like?
 
-![work_process.png](https://github.com/wemake-services/meta/blob/master/assets/work_process.png)
+![work_process.png](https://github.com/wemake-services/meta/blob/master/assets/work_process_revised.png)
 
 Summing up the whole thing. First, we agree on your rate. You then receive one task at a time, and get the next once you have finished. If you find essentials gaps in the problem description, you update the status to 'Request more data', and you get assigned to another task. 
 

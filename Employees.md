@@ -1,6 +1,6 @@
 ## Developers
 Our internal process principles are: 
-**- We pay per task (please read below).**
+- **We pay per task (please read below).**
 - The task rate is not a subject of argument in situ.
 **- We work only remotely.**
 - You are welcome to combine a full-time job with working on us.

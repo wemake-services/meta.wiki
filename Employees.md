@@ -2,7 +2,7 @@
 Our internal process principles are: 
 - **We pay per task (please read below).**
 - The task rate is not a subject of argument in situ.
-**- We work only remotely.**
+- **We work only remotely.**
 - You are welcome to combine a full-time job with working on us.
 - We exercise sound judgement, so you are welcome to introduce it whenever you feel it needs to be introduced.  
 - All that is interesting about the project, or might be used more then one time, must be fixed in documentation.

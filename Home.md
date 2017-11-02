@@ -8,5 +8,5 @@
 - What your process looks like
 - How the issues are assigned
 - What if I can not accomplish this task
-- There are some things that can be done right now
+- There are some things that can not be done right now
 - [Closing issues](https://github.com/wemake-services/meta/wiki/Closing-issues)

@@ -1,5 +1,3 @@
-# GitLab
-
 ## Steps to configure a GitLab project
 
 ### Create the project itself

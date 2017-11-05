@@ -1,7 +1,9 @@
 There are two types of issues we use: `Bug` and `Feature`.
 
 Any time you got stuck or don't know how somethings works: remember, that a documentation issue.
-You need to state that. And documentation will be updated.
+You [need to state that](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned#i-can-not-find-any-information-in-any-of-these-sources). Task will be reassigned for you. Documentation will be updated shortly. And you will continue to work on it once your new current task will be solved.
+
+See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/Definition-of-%22Done%22) is.
 
 
 ## How to complete a Feature

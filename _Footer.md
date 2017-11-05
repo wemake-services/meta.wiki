@@ -11,7 +11,7 @@
 ### Working with issues
 
 - What your process looks like
-- How the issues are assigned
+- How tasks are assigned
 - Definition of "Done"
 - What if I can not accomplish this task
 - There are some things that can not be done right now

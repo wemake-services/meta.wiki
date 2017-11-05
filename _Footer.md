@@ -12,7 +12,7 @@
 
 - What your process looks like
 - How tasks are assigned
-- Definition of "Done"
+- [Definition of "Done"](https://github.com/wemake-services/meta/wiki/Definition-of-%22Done%22)
 - What if I can not accomplish this task
 - There are some things that can not be done right now
 - Writing good commit messages

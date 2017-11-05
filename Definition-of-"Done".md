@@ -1,5 +1,3 @@
-# What "Done" is?
-
 Since we pay per finished (or done) task, it should be obvious for every person in the team: is this task done or not?
 
 So, we need specify a strict number of rules to define "Done" state.

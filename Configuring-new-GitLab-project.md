@@ -21,7 +21,7 @@ Then, just hit `+`:
 It is required to add issue and merge request templates to the repository. In order to copy [the latest version](https://github.com/wemake-services/issue-templates) run locally: 
 
 ```bash
-link="https://github.com/wemake-services/issue-templates/tree/master/.gitlab"; svn checkout ${link/tree\/master/trunk}
+link="https://github.com/wemake-services/issue-templates/tree/master/.gitlab"; rm -rf .gitlab; svn checkout ${link/tree\/master/trunk}
 ```
 
 Also, make sure that the source code contains `.gitlab-ci.yml`. If it does not, the project is not considered valid. And will be **deleted**.

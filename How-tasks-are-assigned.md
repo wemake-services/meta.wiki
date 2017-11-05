@@ -23,7 +23,7 @@ It is a matter of documentation to answer these questions.
 When we shuffle developers they look at the code of each other. 
 In other words, they are constantly making a code review of the entire project.
 
-And since we do not use any modern (or even old-fashioned) chats or messengers, it is only possible to get information in three resources (placed in order of importance):
+And since we do not use any modern (or even old-fashioned) chats or messengers, it is only possible to get information in three sources (placed in order of importance):
 
 - The code itself
 - Documentation

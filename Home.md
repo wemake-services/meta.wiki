@@ -3,6 +3,11 @@
 
 ## Our internal development process
 
+### Creating new project
+
+- [How to configure GitLab for a new project](https://github.com/wemake-services/meta/wiki/Configuring-new-GitLab-project)
+- How to invite all members of a project
+
 ### Working with issues
 
 - What your process looks like

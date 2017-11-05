@@ -1,6 +1,3 @@
-# How we assign tasks to the developers?
-
-
 ## Code Blame
 
 There is such a good thing as a [`Code Blame`](https://dzone.com/articles/git-guilt-blame-and-code-review). 

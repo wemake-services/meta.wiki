@@ -12,7 +12,8 @@
 
 - What your process looks like
 - How the issues are assigned
+- Definition of "Done"
 - What if I can not accomplish this task
 - There are some things that can not be done right now
-- Right good commit messages
+- Writing good commit messages
 - [Closing issues](https://github.com/wemake-services/meta/wiki/Closing-issues)

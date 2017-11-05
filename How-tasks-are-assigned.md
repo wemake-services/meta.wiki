@@ -27,18 +27,18 @@ And since we do not use any modern (or even old-fashioned) chats or messengers, 
 
 - The code itself
 - Documentation
-- GitLab issue
+- GitLab issues
 
 
 ## I can not find any information in any of these sources
 
 Well, situations like this may and will happen. How do we handle them:
 
-0. You got stuck, add "documentation" label to the current issue and ping your architect with the request to fix some particular part that are unclear right now
+0. You got stuck, add "documentation" label to the current issue and ping your architect with the request to fix some particular parts that are unclear right now. You will be [assigned a new issue](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned)
 1. Architect will find the person who [is blamed](https://gitlab.com/gitlab-org/gitlab_git/blame/master/README.md) for this piece of code
-2. Architect will discuss everything he needs to know in the related issues with another developer
+2. Architect will discuss everything he needs to know in the related issues with other developers
 3. Architect will update the documentation to answer all your question
-4. If you are satisfied remove "documentation" label, say "thanks! 👍"
-5. Continue to solve this issue as a normal one
+4. If you are satisfied remove "documentation" label, say "Thanks! 👍"
+5. Continue to solve this issue as a normal one, when your new current issue will be solved
 
 That's it!

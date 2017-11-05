@@ -22,16 +22,16 @@ Prerequisites:
 Task is considered done when:
 
 - You have created a new branch following [our standards](https://github.com/wemake-services/meta/wiki/Closing-issues)
-- You have created a merge request with the [proper message](https://github.com/wemake-services/issue-templates/blob/master/.gitlab/merge_request_templates/Default.md) from your branch into `master`
-- You have filled in every required piece of information in the template, such as: actions you did, time spent, issue to close
-- All the preconfigured `CI` stages passes: existing tests, style and quality checks pass
 - You have added some code to fix a bug or to implement some feature
 - You have added new tests to cover new functionality or regression tests to confirm that bug is fixed
 - You have added comments to illustrate your design decision in source code
 - You have updated project documentation if required
 - You have updated installation instructions or build tools if required
-- Your code passes a code review from one or several other developers including at least one architect
 - You may leave some `TODOs` for future development if required
+- You have created a merge request with the [proper message](https://github.com/wemake-services/issue-templates/blob/master/.gitlab/merge_request_templates/Default.md) from your branch into `master`
+- You have filled in every required piece of information in the template, such as: actions you did, time spent, issue to close
+- All the preconfigured `CI` stages passes: existing tests, style and quality checks pass
+- Your code passes a code review from one or several other developers including at least one architect
 - Your code have been merged into `master`
 
 It may require multiple iterations for you:
@@ -39,4 +39,5 @@ It may require multiple iterations for you:
 - Your code may fail some tests or style checks, so you would need to fix that
 - Your code may fail a code review for multiple reasons: design, code quality, business logic, performance. You will need to fix that
 
-When your merge request is merged - the task is **done**. 
+When your merge request is merged - the task is **done**.
+If your merge request is not merged for any of the reasons above, your task is **undone**.

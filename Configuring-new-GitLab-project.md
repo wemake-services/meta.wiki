@@ -16,7 +16,7 @@ Then, just hit `+`:
 
 ### Adjusting the source code
 
-It is required to add issue and merge request templates to the repository. In order to copy [the latest version](https://github.com/wemake-services/issue-templates) run locally: 
+It is required to add issue and merge request templates to the repository. In order to copy [the latest version](https://github.com/wemake-services/meta) run locally: 
 
 ```bash
 link="https://github.com/wemake-services/meta/tree/master/.gitlab"; rm -rf .gitlab; svn checkout ${link/tree\/master/trunk}

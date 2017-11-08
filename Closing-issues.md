@@ -1,4 +1,4 @@
-There are two types of issues we use: `Bug` and `Feature`.
+There are two types of issues we use for development cycle: `Bug` and `Feature`. Are are [other labels](https://github.com/wemake-services/meta/wiki/Configuring-new-GitLab-project#configuring-issue-labels) for different purposes however.
 
 Any time you got stuck or don't know how somethings works: remember, that a documentation issue.
 You [need to state that](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned#i-can-not-find-any-information-in-any-of-these-sources). Task will be reassigned for you. Documentation will be updated shortly. And you will continue to work on it once your new current task will be solved.

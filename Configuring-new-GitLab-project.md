@@ -32,6 +32,12 @@ Link: `/settings/repository`
 
 ![Imgur](https://i.imgur.com/xrfSCzQ.png)
 
+### Configuring protected tags
+
+- Protect tags starting with `v*`. They are used for a release process.
+
+![Imgur](https://i.imgur.com/YRV6ESu.png)
+
 ### Configuring push rules
 
 - Set `Do not allow users to remove git tags with git push`
@@ -65,6 +71,15 @@ These labels should be created.
 
 ![Imgur](https://i.imgur.com/ZSNhASs.png)
 
+### Configuring deploy docker registry token
+
+Deploy token for `docker` registry is created in personal settings per project.
+Each token should be named the same as a project it uses.
+
+Each token should be valid for a year.
+Each token should have only `read_registry` permission.
+
+![Imgur](https://i.imgur.com/YlXYpGu.png)
 
 ## Done
 

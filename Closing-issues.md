@@ -28,3 +28,9 @@ See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/D
 4. Write any additional tests if needed
 5. Document in docstrings in general documentation what was wrong
 6. [Submit a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request)
+
+
+## Do not close issues by hands
+
+You should never close issues by hands. 
+There's only one way to close an issue: [with a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request#issues).

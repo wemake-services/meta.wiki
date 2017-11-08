@@ -14,7 +14,7 @@ See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/D
 3. Write some code to complete this task
 4. Write some additional tests to cover edge cases and some possible errors
 5. Write documentation about what have you done and **why** you have done it this way
-6. Submit a merge request
+6. [Submit a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request)
 
 
 ## How to fix a Bug
@@ -27,4 +27,4 @@ See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/D
 3. Now, when you have a regression test ready - create a fix for that bug
 4. Write any additional tests if needed
 5. Document in docstrings in general documentation what was wrong
-6. Submit a merge request
+6. [Submit a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request)

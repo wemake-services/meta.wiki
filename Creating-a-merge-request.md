@@ -36,7 +36,7 @@ So, whenever you find yourself in a situation when you are completely stuck - cr
 ## Merge request heading
 
 Merge request heading consists of three main parts: conditional `WIP:`, `${ISSUE_NUMBER}`, explaining heading.
-You should only use `WIP:` when this merge request is not ready to be merged yet.
+You should only use `WIP:` when this merge request [is not ready to be merged yet](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request#when-to-create-a-merge-request).
 Then, you should place your issue number. 
 Merge request heading must have a sane name, very closed to the one used for the original issue.
 
@@ -84,10 +84,15 @@ Use `/spend Xh` where `X` is the number of hours.
 **Required.**
 
 You will need to include `/assign me` [command](https://docs.gitlab.com/ee/user/project/quick_actions.html) in the merge request body. 
-This line is needed to self-assign this request.
+This line is needed to self-assign this request. Every merge request needs to be self-assigned.
 
 ### Feedback
 
 Optional.
 
 Did you spot anything we can improve while working on this issue?
+
+
+## Finishing
+
+Click "Submit merge request" button and you are done!

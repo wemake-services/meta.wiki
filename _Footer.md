@@ -17,3 +17,4 @@
 - There are some things that can not be done right now
 - Writing good commit messages
 - [Closing issues](https://github.com/wemake-services/meta/wiki/Closing-issues)
+- [Creating a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request)

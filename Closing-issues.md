@@ -33,4 +33,5 @@ See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/D
 ## Do not close issues by hands
 
 You should never close issues by hands. 
-There's only one way to close an issue: [with a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request#issues).
+There's only one way to close an issue: [with a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request#issues). 
+Any issue closed by anyone except the architect will be reopened.

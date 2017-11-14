@@ -8,6 +8,11 @@
 - [How to configure GitLab for a new project](https://github.com/wemake-services/meta/wiki/Configuring-new-GitLab-project)
 - How to invite all members of a project
 
+### Environment setup
+
+- One time setup
+- Useful tools
+
 ### Working with issues
 
 - What your process looks like
@@ -15,6 +20,16 @@
 - [Definition of "Done"](https://github.com/wemake-services/meta/wiki/Definition-of-%22Done%22)
 - What if I can not accomplish this task
 - There are some things that can not be done right now
-- Writing good commit messages
 - [Closing issues](https://github.com/wemake-services/meta/wiki/Closing-issues)
 - [Creating a merge request](https://github.com/wemake-services/meta/wiki/Creating-a-merge-request)
+
+### Routine
+
+- Making decisions
+
+### Styleguide
+
+- Writing commit messages
+- Writing comments
+- Writing docstrings
+- Writing documentation

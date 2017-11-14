@@ -1,5 +1,12 @@
 # Table of Contents
 
+## Working with the client
+
+- Providing access to the client
+- Onboarding the client
+- Teaching the client how our ticket system works
+- Teaching the client how to interpret the statistics
+- Billing the client
 
 ## Our internal development process
 

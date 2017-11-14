@@ -6,4 +6,6 @@ Here we document every possible event and action in our company. You can have a 
 
 ## License
 
-Contents of this wiki is licensed under [`GNU General Public License v3.0`](https://choosealicense.com/licenses/gpl-3.0/). Read the limitations of this license before continuing. 
+Contents of this wiki is licensed under [`GNU General Public License v3.0`](https://choosealicense.com/licenses/gpl-3.0/). Original license to this project belongs to [`wemake.services`](wemake.services) company.
+
+Read the limitations of this license before continuing. 

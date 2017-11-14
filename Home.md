@@ -3,3 +3,7 @@ Welcome to our internal wiki!
 [![wemake.services](https://raw.githubusercontent.com/wemake-services/wemake-services.github.io/master/assets/images/wemake-services-logo.png)](http://wemake.services/)
 
 Here we document every possible event and action in our company. You can have a look at how we work.
+
+## License
+
+Contents of this wiki is licensed under [`GNU General Public License v3.0`](https://choosealicense.com/licenses/gpl-3.0/). Read the limitations of this license before continuing. 

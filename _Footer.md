@@ -24,7 +24,7 @@
 ### Working with issues
 
 - What your process looks like
-- Creating issues
+- [Creating issues](https://github.com/wemake-services/meta/wiki/Creating-issues)
 - [How tasks are assigned](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned)
 - [Definition of "Done"](https://github.com/wemake-services/meta/wiki/Definition-of-%22Done%22)
 - What if I can not accomplish this task

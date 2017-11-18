@@ -34,6 +34,11 @@ This type must contain several things:
 
 ### Feature
 
+When to open this type of issues? 
+
+- When the business asks you to implement something
+- When you see a space for improvment 
+
 Each [feature](https://github.com/wemake-services/meta/blob/master/.gitlab/issue_templates/Feature.md) must contain several things:
 
 1. Business task, why this feature is even required? This is the most important part. Without understanding the business task it is impossible to resolve a feature

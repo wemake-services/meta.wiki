@@ -20,7 +20,7 @@ There are also other definitions around the web. I (@sobolevn) personally really
 
 ### Definitions
 
-> Task is considered done when it is closed by the original author.
+Task is considered done **only when** it is **closed** via a merge request created by the task's assignee.
 
 ### Steps to achieve it
 

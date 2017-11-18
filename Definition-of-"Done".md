@@ -14,10 +14,13 @@ There are also other definitions around the web. I (@sobolevn) personally really
 
 Prerequisites:
 
-- To finished some task you should be assigned a task before-hands. See "How tasks are assigned"
+- A task should be [created](https://github.com/wemake-services/meta/wiki/Creating-issues)
+- You should be assigned to the task before-hands. See ["How tasks are assigned"](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned)
 - You have asked all the required questions to understand what you should do
 
-Task is considered done when:
+> Task is considered done when it is closed by the original author.
+
+Since tasks are only closed by a merge request, it may require several steps:
 
 - You have created a new branch following [our standards](https://github.com/wemake-services/meta/wiki/Closing-issues)
 - You have added some code to fix a bug or to implement some feature
@@ -32,7 +35,7 @@ Task is considered done when:
 - Your code passes a code review from one or several other developers including at least one architect
 - Your code have been merged into `master`
 
-It may require multiple iterations for you:
+It may also require multiple iterations for you:
 
 - Your code may fail some tests or style checks, so you would need to fix that
 - Your code may fail a code review for multiple reasons: design, code quality, business logic, performance. You will need to fix that

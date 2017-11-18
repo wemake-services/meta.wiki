@@ -12,13 +12,17 @@ There are also other definitions around the web. I (@sobolevn) personally really
 
 ## Our definition 
 
-Prerequisites:
+### Prerequisites
 
 - A task should be [created](https://github.com/wemake-services/meta/wiki/Creating-issues)
 - You should be assigned to the task before-hands. See ["How tasks are assigned"](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned)
 - You have asked all the required questions to understand what you should do
 
+### Definitions
+
 > Task is considered done when it is closed by the original author.
+
+### Steps to achieve it
 
 Since tasks are only closed by a merge request, it may require several steps:
 

@@ -35,6 +35,7 @@
 ### Routine
 
 - Making decisions
+- Asking questions
 
 ### Styleguide
 

@@ -12,15 +12,13 @@ There are also other definitions around the web. I (@sobolevn) personally really
 
 ## Our definition 
 
+Task is considered done **only when** it is **closed** via a merge request created by the task's assignee.
+
 ### Prerequisites
 
 - A task should be [created](https://github.com/wemake-services/meta/wiki/Creating-issues)
 - You should be assigned to the task before-hands. See ["How tasks are assigned"](https://github.com/wemake-services/meta/wiki/How-tasks-are-assigned)
 - You have asked all the required questions to understand what you should do
-
-### Definitions
-
-Task is considered done **only when** it is **closed** via a merge request created by the task's assignee.
 
 ### Steps to achieve it
 
@@ -43,6 +41,3 @@ It may also require multiple iterations for you:
 
 - Your code may fail some tests or style checks, so you would need to fix that
 - Your code may fail a code review for multiple reasons: design, code quality, business logic, performance. You will need to fix that
-
-When your merge request is merged - the task is **done**.
-If your merge request is not merged for any of the reasons above, your task is **undone**.

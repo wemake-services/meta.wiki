@@ -24,7 +24,7 @@ Head to the next section to learn more.
 
 ### Bug
 
-Bugs happen. Whenever you find one - feel free to open an issue with `Bug` template.
+[Bugs](https://github.com/wemake-services/meta/blob/master/.gitlab/issue_templates/Bug.md) happen. Whenever you find one - feel free to open an issue with `Bug` template.
 This type must contain several things:
 
 1. How it should be
@@ -34,7 +34,7 @@ This type must contain several things:
 
 ### Feature
 
-Each feature must contain several things:
+Each [feature](https://github.com/wemake-services/meta/blob/master/.gitlab/issue_templates/Feature.md) must contain several things:
 
 1. Business task, why this feature is even required? This is the most important part. Without understanding the business task it is impossible to resolve a feature
 2. Are there any technical constrains? Something we should care about

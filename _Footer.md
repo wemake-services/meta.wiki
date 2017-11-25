@@ -36,6 +36,7 @@
 
 - Making decisions
 - Asking questions
+- Migrating the database
 
 ### Styleguide
 

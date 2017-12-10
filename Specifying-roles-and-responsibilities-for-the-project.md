@@ -25,6 +25,7 @@ Should or can I ...?
 |Configure new project|❌|✓|❌|
 |Invite new people|❌|✓|❌|
 |Create initial codebase|❌|✓|❌|
+|Estimating issues|❌|✓|❌|
 |Open "Bug" issue|✓|✓|✓|
 |Open "Feature" issue|✓|✓|✓|
 |Open "Documetation" issue|✓|✓|✓|

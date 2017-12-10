@@ -2,8 +2,9 @@
 
 ## Working with the client
 
+- Onboarding
 - [Access to the project](https://github.com/wemake-services/meta/wiki/Access-to-the-project)
-- How our ticket system works
+- [How our ticket system works](https://github.com/wemake-services/meta/wiki/How-our-ticket-system-works)
 - Statistics
 - Billing
 

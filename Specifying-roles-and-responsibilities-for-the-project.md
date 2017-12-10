@@ -28,7 +28,7 @@ Should or can I ...?
 |Open "Bug" issue|✓|✓|✓|
 |Open "Feature" issue|✓|✓|✓|
 |Open "Documetation" issue|✓|✓|✓|
-|Open "Research" issue|❌|✓|❌|
+|Open "Research" issue|✓|✓|❌|
 |Solve "Bug" issue|❌|✓|✓|
 |Solve "Feature" issue|❌|✓|✓|
 |Solve "Documetation" issue|❌|✓|✓|

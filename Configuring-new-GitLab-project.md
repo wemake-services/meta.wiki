@@ -64,10 +64,11 @@ Our workflow only has `3` possible states of issues:
 - `bug` with red color
 - `feature` with blue color
 - `documentation` with green color
+- `research` with purple color
 
 These labels should be created.
 
-![Imgur](https://i.imgur.com/ZSNhASs.png)
+![Imgur](https://i.imgur.com/KjO9Ncu.png)
 
 ### Configuring deploy docker registry token
 

@@ -32,4 +32,15 @@ As the result he will reformat your ticket with the new content and reassign it.
 
 Since this moment your request will meet our requirements and will be processed.  
 
+
+## Language
+
+We use English as a default language **everywhere**. 
+If for some reason it is hard for you to create tasks in English, you can use Russian. However, it will be still translated into English.
+
+This happens because our team is international and distributed.
+
+
+## How we do it internally?
+
 We have created a [complete internal tutorial](https://github.com/wemake-services/meta/wiki/Creating-issues) about creating tickets.

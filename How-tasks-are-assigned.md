@@ -13,7 +13,7 @@ But when you pass the code to another developer some hidden issues start to unco
 - How to run this program?
 - What does this piece of code do?
 - Why did you need this hack?
-- It is safe to you this method?
+- It is safe to use this method?
 
 It is a matter of documentation to answer these questions. 
 

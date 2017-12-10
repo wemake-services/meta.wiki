@@ -17,6 +17,8 @@ So, all other users are `Developer`s. This table looks something like this:
 
 ## Full list of possible actions
 
+Should or can I ...?
+
 | Action | Client | Architect | Developer |
 |:------:|:------:|:---------:|:---------:|
 |Create new project|❌|✓|❌|

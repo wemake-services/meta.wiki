@@ -11,7 +11,7 @@
 
 ### Creating new project
 
-- Specifying roles and responsibilities for the project
+- [Specifying roles and responsibilities for the project](https://github.com/wemake-services/meta/wiki/Specifying-roles-and-responsibilities-for-the-project)
 - [How to configure GitLab for a new project](https://github.com/wemake-services/meta/wiki/Configuring-new-GitLab-project)
 - How to invite all members of a project
 

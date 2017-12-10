@@ -35,7 +35,7 @@
 ### Routine
 
 - [Making decisions](https://github.com/wemake-services/meta/wiki/Making-decisions)
-- Asking questions
+- [Asking questions](https://github.com/wemake-services/meta/wiki/Asking-questions)
 - Migrating the database
 
 ### Styleguide

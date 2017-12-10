@@ -2,7 +2,7 @@ Each project has several required roles:
 
 | Role      | Description | Responsibilities |
 |-----------|:-----------:|:----------------:|
-| Client    |Single user, who represents a client|Monitoring progress, providing feedback, accepting results, providing business explanations|
+|   Client  |Single user, who represents a client|Monitoring progress, providing feedback, accepting results, providing business explanations|
 | Architect |Single user, who represents the project lead|Is responsible for the project success, including: technical decisions, quality, documentation, and functionality|
 | Developer |Users who deliver code|Solving given tasks, asking questions, delivering results|
 

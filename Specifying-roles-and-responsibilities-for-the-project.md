@@ -13,3 +13,26 @@ So, all other users are `Developer`s. This table looks something like this:
 |-----------|:-----------:|
 | Client    |Ivanov Ivan (@ivanov_ivan)|
 | Architect |Sobolev Nikita (@sobolevn)|
+
+
+## Full list of possible actions
+
+| Action | Client | Architect | Developer |
+|:------:|:------:|:---------:|:---------:|
+|Create new project|❌|✓|❌|
+|Configure new project|❌|✓|❌|
+|Invite new people|❌|✓|❌|
+|Create initial codebase|❌|✓|❌|
+|Open "Bug" issue|✓|✓|✓|
+|Open "Feature" issue|✓|✓|✓|
+|Open "Documetation" issue|✓|✓|✓|
+|Open "Research" issue|❌|✓|❌|
+|Solve "Bug" issue|❌|✓|✓|
+|Solve "Feature" issue|❌|✓|✓|
+|Solve "Documetation" issue|❌|✓|✓|
+|Solve "Research" issue|❌|✓|✓|
+|Open merge request|❌|✓|✓|
+|Review merge request|❌|✓|✓|
+|Configure CI|❌|✓|✓|
+|Deploy|✓|✓|✓|
+|View statistics|✓|✓|✓|

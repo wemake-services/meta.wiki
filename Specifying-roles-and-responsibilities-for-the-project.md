@@ -34,7 +34,7 @@ Should or can I ...?
 |Solve "Documetation" issue|❌|✓|✓|
 |Solve "Research" issue|❌|✓|✓|
 |Open merge request|❌|✓|✓|
-|Review merge request|❌|✓|✓|
+|Review merge request|✓|✓|✓|
 |Configure CI|❌|✓|✓|
 |Deploy|✓|✓|✓|
 |View statistics|✓|✓|✓|

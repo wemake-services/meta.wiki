@@ -7,7 +7,13 @@ For every single project we have to take a lot of different technical decisions:
 Some of this decisions are very easy, some of them are not.
 
 
-## Who can make decisions
+## Who can participate in discussion
+
+Until the issue is closed anyone can participate and share their opinion freely.
+Please, make sure that you opinion is informative, weighed, and polite.
+
+
+## Who make final decisions
 
 Decision can be made by a person who is responsible for the end result.
 In our team this person is [an architect](https://github.com/wemake-services/meta/wiki/Specifying-roles-and-responsibilities-for-the-project#full-list-of-possible-actions).
@@ -26,5 +32,5 @@ So, we have a specific issue label and issue template just for this type of acti
 
 As the result a documentation file should be created describing all the possible options, their drawbacks and strong points.
 
-Also the final decision should be clear.
+Also the final decision and the taken risks should be clear.
 These issues are paid the same as any other issues.

@@ -70,7 +70,7 @@ link="https://github.com/wemake-services/meta/tree/master/.gitlab"; rm -rf .gitl
 
 ### Configuring issue labels
 
-Our workflow only has `3` possible states of issues:
+Our workflow only has `4` possible states of issues:
 
 - `bug` with red color
 - `feature` with blue color
@@ -80,6 +80,13 @@ Our workflow only has `3` possible states of issues:
 These labels should be created.
 
 ![Imgur](https://i.imgur.com/KjO9Ncu.png)
+
+### Creating issue boards
+
+Issue boards are only required to make Cycle Analysis work.
+Create 4 issue boards from the issue labels:
+
+![Imgur](https://i.imgur.com/ewcI5gG.png)
 
 ### Configuring deploy docker registry token
 

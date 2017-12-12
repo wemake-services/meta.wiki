@@ -14,15 +14,26 @@ Then, just hit `+`:
 
 ![New project](https://i.imgur.com/JstdgOU.png)
 
-### Adjusting the source code
+### Creating initial project structure
+
+We are using different generators to create a boilerplate code for the project.
+On this step it is required to create a project with the required generator and the push the initial code to the repository.
+
+Also, make sure that the source code contains `.gitlab-ci.yml`. If it does not, the project is not considered valid. And will be **deleted**.
+
+### Adding project roles
+
+Each project's `README` should contain the [current roles](https://github.com/wemake-services/meta/wiki/Specifying-roles-and-responsibilities-for-the-project) for this project. 
+Who is the client?
+Who is the architect?
+
+### Adding issue templates
 
 It is required to add issue and merge request templates to the repository. In order to copy [the latest version](https://github.com/wemake-services/meta) run locally: 
 
 ```bash
 link="https://github.com/wemake-services/meta/tree/master/.gitlab"; rm -rf .gitlab; svn checkout ${link/tree\/master/trunk}
 ```
-
-Also, make sure that the source code contains `.gitlab-ci.yml`. If it does not, the project is not considered valid. And will be **deleted**.
 
 ### Configuring protected branches
 

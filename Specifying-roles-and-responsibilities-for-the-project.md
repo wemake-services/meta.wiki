@@ -30,6 +30,7 @@ Should or can I ...?
 |Open "Feature" issue|✓|✓|✓|
 |Open "Documetation" issue|✓|✓|✓|
 |Open "Research" issue|✓|✓|❌|
+|Close issues manually|❌|✓|❌|
 |Solve "Bug" issue|❌|✓|✓|
 |Solve "Feature" issue|❌|✓|✓|
 |Solve "Documetation" issue|❌|✓|✓|

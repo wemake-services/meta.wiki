@@ -6,7 +6,8 @@
 - [Access to the project](https://github.com/wemake-services/meta/wiki/Access-to-the-project)
 - [How our ticket system works](https://github.com/wemake-services/meta/wiki/How-our-ticket-system-works)
 - Statistics
-- Billing
+- [Billing](https://github.com/wemake-services/meta/wiki/Billing)
+- [Dealbreakers](https://github.com/wemake-services/meta/wiki/Dealbreakers)
 
 ## Our internal development process
 

@@ -19,7 +19,7 @@ task_cost = task_estimated_hours * assignee_rate
 ## Adjustments 
 
 We also take extra 100% for any kind of work we do as a company's profit.
-For example, we closed 1 tasks with the 50$ subtotal cost. The final result will be:
+For example, we closed 1 task with the 50$ subtotal cost. The final result would be:
 
 ```python
 final_cost = tasks_subtotal * 2

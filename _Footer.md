@@ -1,7 +1,9 @@
 # Table of Contents
 
-## Working with the client
+## Information for clients
 
+- What can we help you with
+- Requirements analysis
 - Onboarding
 - [Access to the project](https://github.com/wemake-services/meta/wiki/Access-to-the-project)
 - [How our ticket system works](https://github.com/wemake-services/meta/wiki/How-our-ticket-system-works)
@@ -43,6 +45,7 @@
 - [Making decisions](https://github.com/wemake-services/meta/wiki/Making-decisions)
 - [Asking questions](https://github.com/wemake-services/meta/wiki/Asking-questions)
 - Migrating the database
+- Auditions
 
 ### Styleguide
 

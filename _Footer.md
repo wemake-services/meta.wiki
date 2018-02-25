@@ -14,6 +14,7 @@
 ### Hiring
 
 - [Job application](https://github.com/wemake-services/meta/wiki/Job-application)
+- [Employees](https://github.com/wemake-services/meta/wiki/Employees)
 
 ### Creating new project
 

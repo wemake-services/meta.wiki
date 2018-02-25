@@ -11,6 +11,10 @@
 
 ## Our internal development process
 
+### Hiring
+
+- [Job application](https://github.com/wemake-services/meta/wiki/Job-application)
+
 ### Creating new project
 
 - [Roles and responsibilities for the project](https://github.com/wemake-services/meta/wiki/Specifying-roles-and-responsibilities-for-the-project)

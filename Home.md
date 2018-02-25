@@ -1,8 +1,15 @@
-Welcome to our internal wiki!
-
 [![wemake.services](https://raw.githubusercontent.com/wemake-services/wemake-services.github.io/master/assets/images/wemake-services-logo.png)](http://wemake.services/)
 
-Here we document every possible event and action in our company. You can have a look at how we work.
+# Hello, we make services!
+
+[wemake.services](http://wemake.services) is a group of technology evangelists and simply those who love to write beautiful code. We are dedicated to deliver products of high quality basing on best practices, broad experience and a good portion of common sense. We focus on large, both public-sector and commercial projects with complicated infrastructure, and we care about what we do.
+
+We love Python and Elixir. We use JavaScript.
+
+## Welcome to our internal wiki
+
+Here we document every possible event and action in our company. 
+You can have a look at how we work.
 
 ## License
 

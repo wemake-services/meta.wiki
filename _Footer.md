@@ -4,6 +4,7 @@
 
 - What can we help you with
 - Requirements analysis
+- How to always be on time
 - Onboarding
 - [Access to the project](https://github.com/wemake-services/meta/wiki/Access-to-the-project)
 - [How our ticket system works](https://github.com/wemake-services/meta/wiki/How-our-ticket-system-works)

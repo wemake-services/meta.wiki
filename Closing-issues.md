@@ -9,7 +9,7 @@ See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/D
 ## How to complete a Feature
 
 0. Ask any question you have in the issue comments before starting
-1. Create a new branch named `feature-${ISSUE_NUMBER}`
+1. Create a new branch named `issue-${ISSUE_NUMBER}`
 2. Implement a simple test to illustrate the desired functionality
 3. Write some code to complete this task
 4. Write some additional tests to cover edge cases and some possible errors
@@ -20,7 +20,7 @@ See what ["To complete an issue"](https://github.com/wemake-services/meta/wiki/D
 ## How to fix a Bug
 
 0. Ask any question you have in the issue comments before starting
-1. Create a new branch named `hotfix-${ISSUE_NUMBER}`
+1. Create a new branch named `issue-${ISSUE_NUMBER}`
 2. Write a test that is failing to validate that this bug exists
     1. If you can not recreate this bug, feel free to submit just a test with clear name and documentation linking to this issue
     2. If test fails indeed, continue to the next step

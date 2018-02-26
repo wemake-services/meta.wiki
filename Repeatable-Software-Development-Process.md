@@ -24,3 +24,7 @@ We would like to honor them:
    - Strong coding standards
    - Continuous integration
    - Test-driven development
+
+4. `Fix time, fix budget, flex scope`
+   Things we took from `FFF`:
+   - Some features can be dropped to deliver things on time

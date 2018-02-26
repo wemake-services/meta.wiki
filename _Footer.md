@@ -3,7 +3,7 @@
 ## Information for clients
 
 - What can we help you with
-- Requirements analysis
+- [Requirements analysis](https://github.com/wemake-services/meta/wiki/Requirements-analysis)
 - How to always be on time
 - Onboarding
 - [Access to the project](https://github.com/wemake-services/meta/wiki/Access-to-the-project)

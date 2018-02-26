@@ -39,10 +39,6 @@ Of course, it is not so simple. There is even [a special standard](https://stand
 And there are multiple techniques to do it. 
 
 
-## How the process looks like
-
-
-
 ## Deliverables 
 
 You will receive a formalized requirements document. 
@@ -51,7 +47,26 @@ It will contain several parts.
 ### Requirements prioritization
 
 We both know that some requirements are more important that the others.
-But we need to know each and why. We use `MoSCow` method to prioritize requirements. 
+But we need to know each and why. We use `MoSCow` method to prioritize requirements.
+This method is based on four main categories: `must`, `should`, `could`, and `won't`.
+Here's an example of how it looks like:
+
+| Feature                                                        | Priority |
+|----------------------------------------------------------------|:--------:|
+| Multiple message providers could be supported                  |   Could  |
+| Authenticated users must be able to send private messages      |   Must   |
+| Authenticated users must be able to logout                     |   Must   |
+| There should be a notification about incoming private message  |  Should  |
+| Encrypted private messages won't be supported                  |   Won't  |
+
+We use these categories to make sure that we all understand which features are the most important ones.
+And which features are out of scope of this project (for now or ever).
+
+We try to plan our `Milestones` to cover the most important features first.
+And after that cover all less important ones.
+
+We also sometimes use these prioritized requirements to cut off some features.
+We never cut off `must` features, we cut off `should` features only if there is a valid reason, and we cut off `could` features when just in a hurry. We never cut off features without client's written confirmation.
 
 ### User stories
 
@@ -74,6 +89,38 @@ Feature: Account Holder withdraws cash
      And the account balance should be $80
      And the card should be returned
 ```
+
+### Business process modeling
+
+We use [`BPMN`](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) to model the key parts of the business process. 
+
+Why this is important? 
+Because we can sync almost everything what's happening in the system in a simple scheme.
+
+That gives a big insight on how things **must** work.
+
+You can have a look at our the real `bpmn` examples [here](https://github.com/wemake-services/meta/tree/master/processes).
+
+### Non-functional requirements
+
+TODO(@sobolevn)
+
+### Milestones
+
+TODO(@sobolevn)
+
+
+## How the process looks like
+
+Process consists of several steps:
+
+![Requirements process](https://i.imgur.com/LyhzqPA.png)
+
+1. Initial discussion. This can be a meeting or a conference call. At this point we collect all your initial requirements. Involves: architect, project manager, client
+2. Analysis. Then we analyze your requirements. We remove duplicate ones, find the most important ones, spot the inconsistencies. Involves: architect, project manager
+3. Then we create intermediate results. We draw schemes, write `gherkin` files. Involves: architect, project manager
+4. And we show them to the client and ask questions we have. When we get answers, we return to analyzing the new information. Involves: architect, project manager, client
+5. The final result. When there no more questions to answer, the process is completed. We send the final result to the client. Involves: project manager, client
 
 
 ## Price

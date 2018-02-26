@@ -14,6 +14,8 @@ We would like to honor them:
    Things we took from `XDSD`:
    - Per-task payment approach
    - No informal communications
+   - Initial rate calculation
+   - No meetings
 
 3. [`XP`](https://en.wikipedia.org/wiki/Extreme_programming)
    Things we took from `XP`:

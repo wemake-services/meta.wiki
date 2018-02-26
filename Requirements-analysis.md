@@ -44,6 +44,10 @@ And there are multiple techniques to do it.
 You will receive a formalized requirements document. 
 It will contain several parts.
 
+### Glossary
+
+TODO(@sobolevn)
+
 ### Requirements prioritization
 
 We both know that some requirements are more important that the others.

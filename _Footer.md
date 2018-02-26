@@ -11,7 +11,7 @@
 - [Billing](https://github.com/wemake-services/meta/wiki/Billing)
 - [Dealbreakers](https://github.com/wemake-services/meta/wiki/Dealbreakers)
 
-## Our internal development process
+## Repeatable Software Development Process
 
 ### Hiring
 

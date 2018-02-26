@@ -1,5 +1,5 @@
 Everyone was once in a situation when you have to estimate something.
-Moreover, some people even starts the conversation with the estimation request.
+Moreover, some people even start the conversation with the estimation request.
 
 Sometimes it looks something like this:
 
@@ -24,11 +24,11 @@ Here's a funny joke to illustrate the point:
 
 ## Finding out what you really need
 
-However we can still help you. 
-Let's start from finding out what you really need.
+However, we can still help you. 
+Let's start with finding out what you really need.
 
-Basically, you will need to answer simple question about:
-1. What the product is going to do?
+Basically, you will need to answer some simple questions about:
+1. What is the product going to do?
 2. Who are the users of this product?
 3. What users' problem are we solving by this product?
 4. When do you **really** need this product?
@@ -60,7 +60,7 @@ Here's an example of how it looks like:
 | Encrypted private messages won't be supported                  |   Won't  |
 
 We use these categories to make sure that we all understand which features are the most important ones.
-And which features are out of scope of this project (for now or ever).
+And which features are out of the scope of this project (for now or ever).
 
 We try to plan our `Milestones` to cover the most important features first.
 And after that cover all less important ones.
@@ -70,10 +70,11 @@ We never cut off `must` features, we cut off `should` features only if there is 
 
 ### User stories
 
-[User stories](https://en.wikipedia.org/wiki/User_story) is a way to specify requirements without wasting much time and resources on the process. User story (in our interpretation) is a valid [`gherkin`](https://github.com/cucumber/cucumber/wiki/Gherkin) file, that will be later used for acceptance testing
+"[User stories](https://en.wikipedia.org/wiki/User_story)" is a way to specify requirements without wasting much time and resources on the process. User story (in our interpretation) is a valid [`gherkin`](https://github.com/cucumber/cucumber/wiki/Gherkin) file, that will be later used for acceptance testing.
 
 Yes, we write requirements that later will be used as tests for the software we build.
-In this case it is very hard to misunderstand each other. And you can be sure that the software works and does what you need.
+In this case, it is very hard to misunderstand each other. 
+And you can be sure that the software works and does what you need.
 
 Here's an example of how `gherkin` looks:
 
@@ -94,10 +95,10 @@ Feature: Account Holder withdraws cash
 
 We use [`BPMN`](https://en.wikipedia.org/wiki/Business_Process_Model_and_Notation) to model the key parts of the business process. 
 
-Why this is important? 
+Why is this important? 
 Because we can sync almost everything what's happening in the system in a simple scheme.
 
-That gives a big insight on how things **must** work.
+That gives a big insight into how things **must** work.
 
 You can have a look at our the real `bpmn` examples [here](https://github.com/wemake-services/meta/tree/master/processes).
 
@@ -112,11 +113,11 @@ TODO(@sobolevn)
 
 ## How the process looks like
 
-Process consists of several steps:
+The process consists of several steps:
 
 ![Requirements process](https://i.imgur.com/LyhzqPA.png)
 
-1. Initial discussion. This can be a meeting or a conference call. At this point we collect all your initial requirements. Involves: architect, project manager, client
+1. Initial discussion. This can be a meeting or a conference call. At this point, we collect all your initial requirements. Involves: architect, project manager, client
 2. Analysis. Then we analyze your requirements. We remove duplicate ones, find the most important ones, spot the inconsistencies. Involves: architect, project manager
 3. Then we create intermediate results. We draw schemes, write `gherkin` files. Involves: architect, project manager
 4. And we show them to the client and ask questions we have. When we get answers, we return to analyzing the new information. Involves: architect, project manager, client

@@ -52,7 +52,7 @@ link="https://github.com/wemake-services/meta/tree/master/.gitlab"; rm -rf .gitl
 - Set `Do not allow users to remove git tags with git push`
 - Set `Check whether author is a GitLab user`
 - Set `Prevent committing secrets to Git`
-- Configure `Branch name` to follow [our format](https://github.com/wemake-services/meta/wiki/Closing-issues) `(feature|hotfix)-\d+`
+- Configure `Branch name` to follow [our format](https://github.com/wemake-services/meta/wiki/Closing-issues) `issue-\d+`
 
 ![Push rules](https://i.imgur.com/l9L6nYM.png)
 

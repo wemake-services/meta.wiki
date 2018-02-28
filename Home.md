@@ -13,6 +13,11 @@ It is a home and the only source of truth for our [`Repeatable Software Developm
 Here we document every possible event and action in our company. 
 You can have a look at how we work.
 
+## Project status
+
+We try to update this wiki as frequently as we can. But that's a lot of work to do!
+Consider this project and `RSDP` as early alpha. Please, feel free [to open an issue](https://github.com/wemake-services/meta/issues) about the thing that confuses you.
+
 ## License
 
 Contents of this wiki is licensed under [`GNU General Public License v3.0`](https://choosealicense.com/licenses/gpl-3.0/). Original license to this project belongs to [`wemake.services`](wemake.services) company.

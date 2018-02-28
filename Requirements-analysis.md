@@ -1,4 +1,4 @@
-After you have understood that we won't give any estimates, let's find out **what** you need and **when** you need it.
+After you have understood that we [won't give any estimates](https://github.com/wemake-services/meta/wiki/Estimates), let's find out **what** you need and **when** you need it.
 
 Basically, you will need to answer some simple questions about:
 1. What is the product going to do?

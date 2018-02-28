@@ -1,31 +1,4 @@
-Everyone was once in a situation when you have to estimate something.
-Moreover, some people even start the conversation with the estimation request.
-
-Sometimes it looks something like this:
-
-> I have an idea about creating a chat-bot with natural language processing and pretty UX. How much would it cost me? And how many days it will take?
-
-The problem is it is almost impossible to tell.
-Companies that do it either:
-
-- Have done the exact same thing for the exact same client with the same development team several times in a row
-- Lie
-
-We don't want to lie. And our projects are never the same. 
-They differ from simple chat-bots to complex logistics automation.
-So, we **won't give you any estimates** at all.
-
-Have you ever seen a project that was on time, scope, and budget? 
-
-Here's a funny joke to illustrate the point:
-
-![Joke about software estimation](https://pbs.twimg.com/media/DVSaNwJXUAE0cL4.jpg)
-
-
-## Finding out what you really need
-
-However, we can still help you. 
-Let's start with finding out what you really need.
+After you have understood that we won't give any estimates, let's find out **what** you need and **when** you need it.
 
 Basically, you will need to answer some simple questions about:
 1. What is the product going to do?

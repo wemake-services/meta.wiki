@@ -11,6 +11,9 @@ Companies that do it either:
 - Have done the exact same thing for the exact same client with the same development team several times in a row
 - Lie
 
+
+## No estimates
+
 We don't want to lie. And our projects are never the same. 
 They differ from simple chat-bots to complex logistics automation.
 So, we **won't give you any estimates** at all.

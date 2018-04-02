@@ -1,1 +1,0 @@
-See https://wemake.services/meta/rsdp/access-to-the-project

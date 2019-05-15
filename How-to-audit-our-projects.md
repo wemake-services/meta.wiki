@@ -40,6 +40,7 @@ What is not a bug?
 - Everything that violates initial requirements, eg.: "You should use MongoDB, it does not matter that requirements states to use MySQL"
 - Something that cannot be proved: "This code is bad". How can you prove it? Compare it to: "This code is complex, because its cyclomatic complexity is 8"
 - Somethings that is out of scope: "Consider adding this new shiny tool". Compare it to: "Consider adding X, it solved Y"
+- Duplicates
 
 ## Access
 
